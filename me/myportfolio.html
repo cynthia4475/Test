@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WHO AM I</title>
+    <link rel="stylesheet" href="stle.css"/>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul> 
+                <li><a href="about">About</a></li>
+
+                <li><a href="hobbies">Hobbies</a></li>
+
+                <li><a href="aims">Aims</a></li>
+
+                <li><a href="objective">Objective</a></li>
+
+            </ul>
+        </nav>
+        <h1> WHO IS CYNTHIA</h1>
+        <p> I am Cynthia Mumbi Waithera an Information Tecnology student</p>
+    </header>
+
+    <section id="accordion-area">
+        <button class="accordion" aria-expanded="true" aria-controls="panel-About">About</button>
+        <div id="panel-About" class="panel" role="region" style="display: block;">
+            <p> I am Cynthia an IT student at Karatina University school of Pure and Applied Science</p>
+            <p>I am very passionate about  coding and tech</p>
+            <p> Giving up is not and will never be a word in my life dictionary</p>
+        </div>
+
+        <button class="accordion" aria-expanded="false" aria-controls="panel-Hobbies">Hobbies</button>
+        <div id="panel-Hobbies" class="panel" style="display: none;" aria-hidden="true">
+            <p> I have varieties of hobbies</p>
+            <p> Hobbies that improve me in different ways</p>
+            <ul>
+                <li> Coding</li>
+                <li> Reading novels</li>
+                <li> Listening to music</li>
+                <li> Having alone time</li>
+            </ul>
+        </div>
+
+        <button class="accordion" aria-expanded="false" aria-controls="panel-Aims">Aims</button>
+        <div id="panel-Aims" class="panel" role="region"  style="display: none;" aria-hidden="">
+            <p> I have aims that pushes me to work extra hard and smart</p>
+            <ul>
+                <li> Master the Fundamental</li>
+                <li> Get comfortable with problem solving</li>
+                <li> Stay Up-to-Date</li>
+                <li> Build Projects</li>
+                <li> Learn Version Control</li>
+            </ul>
+        </div>
+
+        <button class="accordion" aria-expanded="false" aria-controls="panel-Objective">Objective</button>
+        <div id="panel-Objective" class="panel" role="region"  style="display: none;" aria-hidden="true">
+            <p> my objectives are as follows</p>
+            <ul> 
+                <li> To gain solid knowledge and hands on experience</li>
+                <li> To build a strong foundation in software development</li>
+                <li> To enhance my technical and soft skills as an IT student</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <script>
+        const accordion =document.querySelectorAll (".accordion")
+        accordion.forEach ( button => {
+        button .addEventListener ("click", function () {
+        const panel = this.nextElementSibling;
+
+
+        if (panel.style.display === "block") {
+            panel.style.display ="none";
+         } else {
+            panel.style.display ="block"; 
+         }
+
+        });
+        });
+        
+    </script>
+
+    
+    
+</body>
+</html>

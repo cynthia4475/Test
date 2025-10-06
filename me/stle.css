@@ -1,0 +1,39 @@
+body{ 
+    background-color: azure;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+header{
+    color: black;
+    font-size: x-large;
+}
+
+nav {
+    color: brown;
+    font-size: large;
+}
+ nav ul {
+    color: blueviolet;
+    font-size: medium;
+    list-style: none;
+    display: flex;
+ }
+
+ p {
+    color: black;
+    font-size: medium;
+ }
+
+ nav a:hover{
+    background-color: blueviolet;
+ }
+
+ panel{
+    display: none;
+    padding: 10px;
+ }
+
+ nav a {
+   display: block ;
+   padding: 10px;
+ }
